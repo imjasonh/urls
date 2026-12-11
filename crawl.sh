@@ -9,7 +9,12 @@ while read l; do
   fn=${l#"https://"}
   echo $fn
   mkdir -p $(dirname $fn)
-  curl -s $l | jq > $fn
+
+  if response=$(curl -fsS "$l"); then
+    jq . <<< "$response" > "$fn"
+  else
+    echo "Warning: curl failed for $l" >&2
+  fi
 done < urls.txt
 
 tmp=$(mktemp)
