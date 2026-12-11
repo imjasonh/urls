@@ -1,0 +1,57 @@
+{
+  "issuer": "https://api.cursor.com",
+  "jwks_uri": "https://api.cursor.com/keys",
+  "response_types_supported": [
+    "id_token"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "claims_supported": [
+    "iss",
+    "sub",
+    "aud",
+    "iat",
+    "nbf",
+    "exp",
+    "jti",
+    "nonce",
+    "cloud_agent_id",
+    "worker_id",
+    "agent_runtime",
+    "owner_email",
+    "owner_user_id",
+    "owner_service_account_id",
+    "team_id",
+    "organization_id",
+    "turn_id",
+    "turn_start",
+    "repo_url",
+    "repo_urls",
+    "repo_count",
+    "branch_name",
+    "source",
+    "automation_id",
+    "environment_id",
+    "grok_bot_agent_id",
+    "grok_bot_box_kind",
+    "routine_id",
+    "routine_run_id",
+    "triggered_by_origin",
+    "triggered_by_verification",
+    "triggered_by_platform",
+    "triggered_by_platform_workspace_id",
+    "triggered_by_platform_user_id",
+    "triggered_by_user_id",
+    "triggered_by_email"
+  ],
+  "x_cursor_audience_bound": true,
+  "x_cursor_sub_claims_supported": [
+    "team_id",
+    "organization_id",
+    "environment_id"
+  ]
+}
