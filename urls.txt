@@ -27,6 +27,12 @@ https://appleid.apple.com/auth/keys
 https://login.microsoft.com/common/.well-known/openid-configuration
 https://login.microsoft.com/common/discovery/keys
 
+# Cursor and Origin OIDC
+https://api.cursor.com/keys
+https://api.cursor.com/.well-known/openid-configuration
+https://api.cursor.com/v1/origin/keys
+https://api.cursor.com/v1/origin/.well-known/openid-configuration
+
 # Terraform Cloud OIDC
 https://app.terraform.io/.well-known/openid-configuration
 https://app.terraform.io/.well-known/jwks
