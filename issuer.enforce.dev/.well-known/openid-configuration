@@ -37,5 +37,9 @@
   ],
   "token_endpoint_auth_methods_supported": [
     "none"
+  ],
+  "response_modes_supported": [
+    "query",
+    "fragment"
   ]
 }
