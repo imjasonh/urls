@@ -2,14 +2,6 @@
   "keys": [
     {
       "kty": "OKP",
-      "kid": "kz2l6Zro5REfO9CjLTR_6AKTs49OOQyfKoPT_-b9fuI",
-      "alg": "EdDSA",
-      "use": "sig",
-      "crv": "Ed25519",
-      "x": "tPcDLIxYRcc_fcvYmq20zIIAftLIu5vNnkVbFdiaTcI"
-    },
-    {
-      "kty": "OKP",
       "kid": "yTUsN6j-5mjFC2ROm61-ySoOwzB4UQuLV26RfYIIgms",
       "alg": "EdDSA",
       "use": "sig",
@@ -23,6 +15,14 @@
       "use": "sig",
       "crv": "Ed25519",
       "x": "AGRXl4PEutGWpTmqTCQ9Qqb-2sEW_2GowTY-a6k0U_k"
+    },
+    {
+      "kty": "OKP",
+      "kid": "PopbInBJY7fdJee66fm49DeSsipip_M0m_0XrrFjr34",
+      "alg": "EdDSA",
+      "use": "sig",
+      "crv": "Ed25519",
+      "x": "o_KEZq_Lp2nFvnuU7FfgGfZwI3fKzryNQk9-2uRHT5c"
     }
   ]
 }
