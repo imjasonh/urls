@@ -27,6 +27,18 @@
     {
       "kty": "RSA",
       "use": "sig",
+      "kid": "ESr7V6Fl-nACpUvRyGLs1ZPrHbE",
+      "x5t": "ESr7V6Fl-nACpUvRyGLs1ZPrHbE",
+      "n": "yYvSgquPZPxSuhZv9YPELJsEy6mn2zMj2LMCINDEWwlPxBinaVd1sHXvHrxF38aZIxusT74-KECV1uWu60R0bZKOl22ssHAQLq1Q85E6aCp2feQ8r3w_9wjiyS0YP3UhGSN-TaFe9BmbhdvFh6ZQWX_NWjEYtmaGMLCDGHXW_GJ0k_dj1OFbBpwruwqbr2hMd3FLLA8tUnVwB8nb-Tu6Huw0WjEqBI8MDHaUqIVCj1sGl8qJTMtpvdHMGCMBOg4PiJHoZvwv-cxtudx0vrZ0DJ-c0VHMF9F0LfEUx3X0zmJMEUjSDYe9gzMpzGRtk2A2hooVv_KHRNJbSEd_HPgblw",
+      "e": "AQAB",
+      "x5c": [
+        "MIIC/TCCAeWgAwIBAgIITLpj4u7JfXQwDQYJKoZIhvcNAQELBQAwLTErMCkGA1UEAxMiYWNjb3VudHMuYWNjZXNzY29udHJvbC53aW5kb3dzLm5ldDAeFw0yNjEyMjUyMDAyMzZaFw0zMTEyMjUyMDAyMzZaMC0xKzApBgNVBAMTImFjY291bnRzLmFjY2Vzc2NvbnRyb2wud2luZG93cy5uZXQwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDJi9KCq49k/FK6Fm/1g8QsmwTLqafbMyPYswIg0MRbCU/EGKdpV3Wwde8evEXfxpkjG6xPvj4oQJXW5a7rRHRtko6XbaywcBAurVDzkTpoKnZ95DyvfD/3COLJLRg/dSEZI35NoV70GZuF28WHplBZf81aMRi2ZoYwsIMYddb8YnST92PU4VsGnCu7CpuvaEx3cUssDy1SdXAHydv5O7oe7DRaMSoEjwwMdpSohUKPWwaXyolMy2m90cwYIwE6Dg+Ikehm/C/5zG253HS+tnQMn5zRUcwX0XQt8RTHdfTOYkwRSNINh72DMynMZG2TYDaGihW/8odE0ltIR38c+BuXAgMBAAGjITAfMB0GA1UdDgQWBBQ9tHS1k/ygtq0dicPddZ1S8OwGiDANBgkqhkiG9w0BAQsFAAOCAQEAhdxGujF7AxfgkJKBFX4MCOIMppzpnxwhO247iFN/RHj8Zrp707IZ7XOz10rKes0cJ0adtyTsVA7DmGL3zZWxPTIfYNwG3Iagz/UlcWMWF2QX8IIsVl0Ndaq9CjIwO8z4pQyJtWOp1RbzENuZ6AT7kgQBfAJ0PeNF/LQqWxMAMb7ZNSK/7IoFO3puRvwKJ5y/0ecWHuoLZHYEcMelrxuJdFGTzilic9fSIA094bD90kvBuWsCUpk9tgiwZjAMA0USf9CRoDkVojLndxMTAjkAmLkrHYO4kr7gk4HJ4wD1YiTOl2GjJwzEHFkEGccJy1ko8mILwxefAh/brNicoh0o/g=="
+      ],
+      "cloud_instance_name": "microsoftonline.com"
+    },
+    {
+      "kty": "RSA",
+      "use": "sig",
       "kid": "L_r3E7strwNcMbhoe1XiB1oEDdM",
       "x5t": "L_r3E7strwNcMbhoe1XiB1oEDdM",
       "n": "oyZn8sN10G5NfT-Sx9dqO519s7rKHjNEW-Nl8sz1yOiA6h6Ni3DG8_vQsrpWe5eYBg-92L6neDKgXj2drT21cyIqXhzXv7zfB4QxvyLB6mb3J5wLgKTuSbRlpm_3PRPtdSq-4wJ_3-JQqEMepMfowXujr9JnGjmH45YpwiwDk1J3D_RdkkNnHw3mj53IAVbk5fObOMuPUiQbWXAiwjLELhOaFYvSN1QXb_yNV0Q1-lWpn5_t2arUYA60ZysR9zFGf6dmHPJ0DUgUjIWTKUzslWEJ2Lwtxh6a2pwEsfuUh8AMeDFAzSHVx4-liE3uZ7krkkYiEo7j0oIyPXadsZZnvQ",
